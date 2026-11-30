@@ -41,6 +41,10 @@ export const getSummaryFromMarkdown = async (markdown: string, targetLength: num
       // Skip links.
       return;
     }
+    if (node.type === 'blockquote') {
+      // Skip blockquote. It is out of general flow of the markdown and simplest way to handle github alert markers.
+      return;
+    }
     if (node.type === 'text' || node.type === 'inlineCode') {
       const text = node.value;
       if (text) {
