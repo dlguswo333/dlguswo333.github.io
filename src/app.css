@@ -109,8 +109,7 @@ body.dark .post .markdown-alert {
     margin-bottom: 0;
     font-weight: bold;
 }
-.post .markdown-alert p:nth-child(2) {
-    margin-top: 0.5rem;
+.post .markdown-alert > :last-child {
     margin-bottom: 1rem;
 }
 /** note, tip, warning alerts */
