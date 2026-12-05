@@ -56,7 +56,7 @@ const handleMarkdownFileChange = (filePath: string, {ws}: {ws: WebSocketServer})
 
 const reloadPlugin = (): PluginOption => ({
   name: 'reload',
-  configureServer(server) {
+  configureServer (server) {
     const {ws, watcher} = server;
     watcher.on('change', (filePath) => {
       if (filePath.endsWith('.md')) {
@@ -80,9 +80,9 @@ export default defineConfig({
         assets: 'build',
         fallback: undefined,
         precompress: false,
-        strict: true
+        strict: true,
       }),
-      prerender: {crawl: true, entries: ['*']}
+      prerender: {crawl: true, entries: ['*']},
     }),
     reloadPlugin()
   ],
