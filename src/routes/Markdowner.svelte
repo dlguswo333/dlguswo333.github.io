@@ -2,9 +2,9 @@
   import type {Parent, RootContent} from 'hast';
   import Self from './Markdowner.svelte';
   import SelfSvg from './MarkdownerSvg.svelte';
-  import {getHtmlAttributes} from '$lib/string';
+  import {getHtmlAttributes} from '#lib/string.ts';
   import CodeBlock from './CodeBlock.svelte';
-  import Img from '$lib/components/Img.svelte';
+  import Img from '#lib/components/Img.svelte';
 
   interface Props {
     node: Parent | RootContent;

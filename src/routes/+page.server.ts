@@ -1,5 +1,5 @@
-import {paginationSize} from '$lib';
-import crawlPosts, {groupPostsByTopic} from '$lib/crawlPosts';
+import {paginationSize} from '#lib';
+import crawlPosts, {groupPostsByTopic} from '#lib/crawlPosts.ts';
 
 export const load = async () => {
   const groupedPosts = groupPostsByTopic(await crawlPosts());

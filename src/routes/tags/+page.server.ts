@@ -1,5 +1,5 @@
-import crawlPosts from '$lib/crawlPosts';
-import type {PostMetadata, TOCItem} from '$lib/types';
+import crawlPosts from '#lib/crawlPosts.ts';
+import type {PostMetadata, TOCItem} from '#lib/types.ts';
 
 export const load = async () => {
   // Since posts are crawled in time order,

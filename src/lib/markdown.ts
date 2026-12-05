@@ -17,8 +17,8 @@ import yaml from 'yaml';
 import type {Root as MdastRoot, RootContent as MdastRootContent} from 'mdast';
 import type {Element, Parent, Root as HastRoot, RootContent as HastRootContent, Properties} from 'hast';
 import type {TOCItem} from './types';
-import {maxHeadingDepthInToc} from '$lib';
-import {removeXSSCharacters} from '$lib/string';
+import {maxHeadingDepthInToc} from '#lib';
+import {removeXSSCharacters} from '#lib/string.ts';
 
 /** To prevent unintended overlap between heading IDs. */
 export const getHeadingPrefix = (index: number) => `${index}-`;

@@ -1,6 +1,6 @@
 <script lang="ts">
-  import {name, email, githubUserName} from '$lib';
-  import GithubMark from '$lib/components/GithubMark.svelte';
+  import {name, email, githubUserName} from '#lib';
+  import GithubMark from '#lib/components/GithubMark.svelte';
 
   const profileImageSrc = `https://github.com/${githubUserName}.png`;
 </script>

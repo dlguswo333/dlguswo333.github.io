@@ -1,8 +1,8 @@
 <script lang="ts">
   import TocItemComponent from './TOCItemComponent.svelte';
-  import type {TOCItem} from '$lib/types';
-  import {headingHighlight} from '$lib/store';
-  import {showTOC} from '$lib/store';
+  import type {TOCItem} from '#lib/types.ts';
+  import {headingHighlight} from '#lib/store.ts';
+  import {showTOC} from '#lib/store.ts';
   import {onMount} from 'svelte';
 
   interface Props {

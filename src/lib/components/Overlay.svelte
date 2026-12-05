@@ -1,6 +1,6 @@
 <script lang="ts">
   import {onMount} from 'svelte';
-  import {showTOC} from '$lib/store';
+  import {showTOC} from '#lib/store.ts';
 
   const hideOverlay = () => {
     $showTOC = false;

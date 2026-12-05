@@ -1,6 +1,6 @@
 <script lang="ts">
-  import MainSection from '$lib/components/MainSection.svelte';
-  import TOC from '$lib/components/TOC.svelte';
+  import MainSection from '#lib/components/MainSection.svelte';
+  import TOC from '#lib/components/TOC.svelte';
   import PostLine from '../PostLine.svelte';
 
   let {data} = $props();

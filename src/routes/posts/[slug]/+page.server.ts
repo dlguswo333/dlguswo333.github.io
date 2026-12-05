@@ -1,5 +1,5 @@
-import {paginationSize} from '$lib';
-import crawlPosts, {groupPostsByTopic} from '$lib/crawlPosts';
+import {paginationSize} from '#lib';
+import crawlPosts, {groupPostsByTopic} from '#lib/crawlPosts.ts';
 import {error, type Load} from '@sveltejs/kit';
 
 export const load: Load = async ({params}) => {

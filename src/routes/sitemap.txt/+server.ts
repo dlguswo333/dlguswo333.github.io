@@ -1,5 +1,5 @@
-import {blogFullUrl} from '$lib';
-import crawlPosts from '$lib/crawlPosts';
+import {blogFullUrl} from '#lib';
+import crawlPosts from '#lib/crawlPosts.ts';
 
 export const prerender = true;
 

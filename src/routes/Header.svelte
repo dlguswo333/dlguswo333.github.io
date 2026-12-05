@@ -1,8 +1,8 @@
 <script lang="ts">
-  import ColorThemeButton from '$lib/components/ColorThemeButton.svelte';
-  import HeaderLink from '$lib/components/HeaderLink.svelte';
-  import TocIcon from '$lib/components/TOCIcon.svelte';
-  import {showTOC, shouldShowTOCButton} from '$lib/store';
+  import ColorThemeButton from '#lib/components/ColorThemeButton.svelte';
+  import HeaderLink from '#lib/components/HeaderLink.svelte';
+  import TocIcon from '#lib/components/TOCIcon.svelte';
+  import {showTOC, shouldShowTOCButton} from '#lib/store.ts';
   import {page} from '$app/state';
 
   let links = $derived([

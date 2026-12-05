@@ -2,12 +2,12 @@
   import '../app.css';
   import Footer from './Footer.svelte';
   import Header from './Header.svelte';
-  import Overlay from '$lib/components/Overlay.svelte';
-  import {shouldShowOverlay} from '$lib/store';
+  import Overlay from '#lib/components/Overlay.svelte';
+  import {shouldShowOverlay} from '#lib/store.ts';
   import {onMount} from 'svelte';
-  import {customEvent, defaultTitle} from '$lib/index';
+  import {customEvent, defaultTitle} from '#lib/index.ts';
   import {page} from '$app/state';
-  import type {ReloadPayloadData} from '$lib/types';
+  import type {ReloadPayloadData} from '#lib/types.ts';
 
   interface Props {
     children?: import('svelte').Snippet;

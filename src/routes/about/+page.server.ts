@@ -1,5 +1,5 @@
-import {postBasePath} from '$lib';
-import {getHtmlFromMarkdown} from '$lib/markdown.js';
+import {postBasePath} from '#lib';
+import {getHtmlFromMarkdown} from '#lib/markdown.js';
 import {error} from '@sveltejs/kit';
 import fs from 'node:fs/promises';
 import path from 'node:path';
