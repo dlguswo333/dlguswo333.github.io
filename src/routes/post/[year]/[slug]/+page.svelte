@@ -1,11 +1,11 @@
 <script lang="ts">
-  import Category from '$lib/components/Category.svelte';
-  import MainSection from '$lib/components/MainSection.svelte';
-  import TOC from '$lib/components/TOC.svelte';
-  import Tag from '$lib/components/Tag.svelte';
+  import Category from '#lib/components/Category.svelte';
+  import MainSection from '#lib/components/MainSection.svelte';
+  import TOC from '#lib/components/TOC.svelte';
+  import Tag from '#lib/components/Tag.svelte';
   import {onMount} from 'svelte';
-  import {blogFullUrl, defaultLang, defaultOgImageUrl, defaultTitle, name} from '$lib/index';
-  import Lang from '$lib/components/Lang.svelte';
+  import {blogFullUrl, defaultLang, defaultOgImageUrl, defaultTitle, name} from '#lib/index.ts';
+  import Lang from '#lib/components/Lang.svelte';
   import {afterNavigate} from '$app/navigation';
 
   let {data} = $props();
@@ -35,13 +35,15 @@
     };
   });
 
-  afterNavigate(() => {
+  afterNavigate(({shallow, type}) => {
+    if (shallow && type === 'goto') return;
+
     // Update document lang property even in the case the component do not re-mount.
     document.documentElement.lang = postLang;
   });
 </script>
 <svelte:head>
-  <title>{(postTitle ? `${postTitle} | ` : '')}{name}'s blog</title>
+  <title>{postTitle ? `${postTitle} | ` : ''}{name}'s blog</title>
   {#if postAvailableLangs.length > 1}
     {#each postAvailableLangs as lang (lang)}
       <link rel="alternate" hreflang={lang} href={new URL(getPostPathWithLang(lang), blogFullUrl).toString()} />

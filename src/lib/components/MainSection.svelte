@@ -1,8 +1,8 @@
 <script lang="ts">
   import {onMount} from 'svelte';
-  import {headingHighlight, shouldShowTOCButton, tocItemHeight} from '$lib/store';
-  import throttleWithLast from '$lib/throttleWithLast';
-  import {maxHeadingDepthInToc} from '$lib';
+  import {headingHighlight, shouldShowTOCButton, tocItemHeight} from '#lib/store.ts';
+  import throttleWithLast from '#lib/throttleWithLast.ts';
+  import {maxHeadingDepthInToc} from '#lib';
   import Markdowner from '../../routes/Markdowner.svelte';
   import type {Root, Parent} from 'hast';
 

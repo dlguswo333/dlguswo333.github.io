@@ -1,5 +1,5 @@
 <script lang="ts">
-  import {toggleTheme} from '$lib/colorTheme';
+  import {toggleTheme} from '#lib/colorTheme.ts';
   const description = 'Toggle color theme';
 </script>
 <button type="button" title={description} aria-label={description}

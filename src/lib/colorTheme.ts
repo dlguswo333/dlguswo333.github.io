@@ -1,5 +1,5 @@
-import type {ColorTheme} from '$lib/types';
-import {browser} from '$app/environment';
+import type {ColorTheme} from '#lib/types.ts';
+import {browser} from '$app/env';
 
 export const getCurrentTheme = () => {
   const systemTheme: ColorTheme = window.matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light';

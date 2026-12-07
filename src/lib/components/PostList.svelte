@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type {PostMetadata} from '$lib/types';
+  import type {PostMetadata} from '#lib/types.ts';
   import MainSection from './MainSection.svelte';
   import Pagination from './Pagination.svelte';
   import PostCard from './PostCard.svelte';

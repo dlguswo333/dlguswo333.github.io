@@ -1,6 +1,6 @@
 <script lang="ts">
-  import PostList from '$lib/components/PostList.svelte';
-  import {defaultTitle, name} from '$lib/index';
+  import PostList from '#lib/components/PostList.svelte';
+  import {defaultTitle, name} from '#lib/index.ts';
   import {onMount} from 'svelte';
 
   let {data} = $props();

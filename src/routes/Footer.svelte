@@ -1,6 +1,6 @@
 <script lang="ts">
-  import {blogRepositoryLink, name} from '$lib';
-  import GithubMark from '$lib/components/GithubMark.svelte';
+  import {blogRepositoryLink, name} from '#lib';
+  import GithubMark from '#lib/components/GithubMark.svelte';
   const startYear = 2021;
   const endYear = new Date().getFullYear();
 </script>

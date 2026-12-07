@@ -1,4 +1,4 @@
-import {blogFullUrl} from '$lib';
+import {blogFullUrl} from '#lib';
 
 export const prerender = true;
 

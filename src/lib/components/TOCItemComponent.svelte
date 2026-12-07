@@ -1,6 +1,6 @@
 <script lang="ts">
-  import type {TOCItem} from '$lib/types';
-  import {tocItemHeight} from '$lib/store';
+  import type {TOCItem} from '#lib/types.ts';
+  import {tocItemHeight} from '#lib/store.ts';
 
   interface Props {
     item: TOCItem;

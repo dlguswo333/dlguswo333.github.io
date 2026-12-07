@@ -1,7 +1,7 @@
 <script lang="ts">
-  import {defaultLang} from '$lib/index';
-  import Tag from '$lib/components/Tag.svelte';
-  import type {PostMetadata} from '$lib/types';
+  import {defaultLang} from '#lib/index.ts';
+  import Tag from '#lib/components/Tag.svelte';
+  import type {PostMetadata} from '#lib/types.ts';
   import Category from './Category.svelte';
   import {resolve} from '$app/paths';
 
@@ -16,10 +16,9 @@
 
 {#snippet Anchor(post: PostMetadata, text: string)}
   <a
-    href={resolve(`/post/${post.date.split('-')[0]}/${post.id}/`)}
-    class="text-sky-500 visited:text-purple-600 hover:brightness-125 active:brightness-150 mr-2">
-    {text}
-  </a>
+    href={resolve(`post/${post.date.split('-')[0]}/${post.id}/`)}
+    class="text-sky-500 visited:text-purple-600 hover:brightness-125 active:brightness-150 mr-2"
+  >{text}</a>
 {/snippet}
 
 <section

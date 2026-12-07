@@ -1,12 +1,12 @@
-import {postBasePath} from '$lib';
-import {getAvailableLanguagesOfPost, getDateLangIdFromPostPath} from '$lib/crawlPosts';
-import {getFrontmatterFromMarkdown, getHtmlFromMarkdown} from '$lib/markdown.js';
-import type {Frontmatter} from '$lib/types';
+import {postBasePath} from '#lib';
+import {getAvailableLanguagesOfPost, getDateLangIdFromPostPath} from '#lib/crawlPosts.ts';
+import {getFrontmatterFromMarkdown, getHtmlFromMarkdown} from '#lib/markdown.js';
+import type {Frontmatter} from '#lib/types.ts';
 import {error} from '@sveltejs/kit';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import type {PageServerLoad} from './$types';
-import {getImageSizes} from '$lib/server';
+import {getImageSizes} from '#lib/server.ts';
 
 export const load: PageServerLoad = async ({params}) => {
   const {year, slug} = params;

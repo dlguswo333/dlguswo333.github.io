@@ -1,5 +1,5 @@
 import fs from 'node:fs/promises';
-import {fileExists} from '$lib/server';
+import {fileExists} from '#lib/server.ts';
 import * as z from 'zod';
 
 /**

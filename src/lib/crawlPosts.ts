@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {getFrontmatterFromMarkdown, getSummaryFromMarkdown} from './markdown';
-import {postBasePath} from '$lib';
+import {postBasePath} from '#lib';
 import {postMetadataType, type Frontmatter, type PostMetadata} from './types';
 import FileBasedCache from './FileBasedCache';
 

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import {getClasses} from '$lib/string';
+  import {getClasses} from '#lib/string.ts';
 
   interface Props {
     children?: import('svelte').Snippet;

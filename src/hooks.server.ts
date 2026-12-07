@@ -1,5 +1,5 @@
-import {defaultLang} from '$lib';
-import type {Handle} from '@sveltejs/kit';
+import {defaultLang} from '#lib';
+import type {Handle} from '@sveltejs/kit/hooks';
 
 // server Hooks do not run on client side navigation,
 // thus be careful to correctly set lang field on client side navigation.
